@@ -32,7 +32,7 @@ footer{position:relative;min-height:min(100svh,75vw);padding:calc(var(--pad)*2.5
 footer>img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 40%}
 .bar{position:relative;display:block;background:var(--blue);color:var(--ink);font-weight:700;text-decoration:none;translate:var(--dx,0) var(--dy,0);user-select:none;-webkit-user-select:none}
 .mail{width:100%;font-size:clamp(24px,5.6vw,96px);line-height:1;letter-spacing:-.045em;padding:.12em .16em .16em}
-.mail{margin-top:auto}
+.mail{margin-top:auto}.mail+.mail{margin-top:10px}
 .tags{display:flex;gap:clamp(5px,.7vw,10px);margin-top:10px}
 .tags .bar{font-size:clamp(14px,1.15vw,18px);line-height:1.2;padding:.5em .55em .8em;white-space:nowrap}
 footer a.bar:hover,.stay a:hover{background:var(--ink);color:var(--white)}
@@ -46,7 +46,7 @@ h1 span{display:inline}h1 span:last-child{display:block}
 .me{grid-template-columns:1fr;margin:0;padding-right:0;gap:0}.me img{max-height:none}
 .words{padding:calc(var(--pad)*2) var(--pad)}
 footer{min-height:125vw;padding:calc(var(--pad)*2.5) var(--pad) var(--pad)}
-.mail{font-size:calc((100vw - 2*var(--pad))/13.3);white-space:nowrap;padding:.2em .16em .26em}
+.mail{font-size:calc((100vw - 2*var(--pad))/13.3);white-space:nowrap;padding:.2em .16em .26em}.mail+.mail{margin-top:5px}
 .tags{flex-wrap:wrap;width:100%;gap:5px;margin-top:5px}
 .tags .bar{flex:1 0 auto;font-size:3.7vw;line-height:1;padding:.85em .5em .9em;text-align:center}
 .tags .bar br,.tags .bar span{display:none}
