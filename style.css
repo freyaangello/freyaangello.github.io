@@ -46,9 +46,9 @@ h1 span{display:inline}h1 span:last-child{display:block}
 .me{grid-template-columns:1fr;margin:0;padding-right:0;gap:0}.me img{max-height:none}
 .words{padding:calc(var(--pad)*2) var(--pad)}
 footer{min-height:125vw;padding:calc(var(--pad)*2.5) var(--pad) var(--pad)}
-.mail{font-size:6.3vw;white-space:nowrap;padding:.3em .3em .36em}
+.mail{font-size:calc((100vw - 2*var(--pad))/13.3);white-space:nowrap;padding:.2em .16em .26em}
 .tags{flex-wrap:wrap;width:100%;gap:5px;margin-top:5px}
 .tags .bar{flex:1 0 auto;font-size:3.7vw;line-height:1;padding:.85em .5em .9em;text-align:center}
 .tags .bar br,.tags .bar span{display:none}
-.tags .stay{flex-basis:100%;font-size:4.4vw;padding:.7em .43em .8em;text-align:left}}
+.tags .stay{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
