@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freyaangello.com/sitemap.xml
