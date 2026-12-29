@@ -48,7 +48,7 @@ h1 span{display:inline}h1 span:last-child{display:block}
 footer{min-height:125vw;padding:calc(var(--pad)*2.5) var(--pad) var(--pad)}
 .mail{font-size:calc((100vw - 2*var(--pad))/13.3);white-space:nowrap;padding:.2em .16em .26em}.mail+.mail{margin-top:5px}
 .tags{flex-wrap:wrap;width:100%;gap:5px;margin-top:5px}
-.tags .bar{flex:1 0 auto;font-size:3.7vw;line-height:1;padding:.85em .5em .9em;text-align:center}
+.tags .bar{flex:1 0 auto;font-size:3.7vw;line-height:1;padding:.85em .5em .9em calc((100vw - 2*var(--pad))*.0145)}
 .tags .bar br,.tags .bar span{display:none}
 .tags .stay{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
